@@ -1,0 +1,1 @@
+{"description":"CubeTwist — a two-phase (Kociemba) Rubik's Cube solver for make.fun","license":"MIT","main":"main.ts","name":"cubetwist","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
